@@ -37,9 +37,3 @@ You can prompt your AI assistant using the following patterns:
 ### Security Auditing
 
 > *"Search for logs matching pattern 'failed login IP: 192.168.' in the last week."*
-
----
-
-| **Technical Support** | 📧 [[Email the Maintainer](mailto:theoluwatunmiseolatunbosun@gmail.com)](mailto:theoluwatunmiseolatunbosun@gmail.com) |
-| **Bug Reports** | 🐛 [[GitHub Issues](https://www.google.com/search?q=../../issues)](https://www.google.com/search?q=../../issues) |
-| **Feature Ideas** | 💬 [[GitHub Discussions](https://www.google.com/search?q=../../discussions)](https://www.google.com/search?q=../../discussions) |
