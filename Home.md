@@ -1,6 +1,6 @@
 # CP Logs MCP Server
 
-The **CP Logs MCP Server** is a specialized implementation of the [[Model Context Protocol](https://www.google.com/search?q=https://modelcontextprotocol.io/)](https://www.google.com/search?q=https://modelcontextprotocol.io/) designed to bridge the gap between AI assistants and Cloud Platform logs. It empowers LLMs to filter, analyze, and aggregate massive log datasets with precision.
+The **CP Logs MCP Server** is a specialized implementation of the [[Model Context Protocol](https://www.google.com/search?q=https://modelcontextprotocol.io/)] designed to bridge the gap between AI assistants and Cloud Platform logs. It empowers LLMs to filter, analyze, and aggregate massive log datasets with precision.
 
 ## 📖 Overview
 
